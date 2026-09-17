@@ -1,0 +1,12 @@
+data/
+*.csv
+*.index
+
+venv/
+__pycache__/
+*.pyc
+
+.cache/
+*.pkl
+
+*.log
