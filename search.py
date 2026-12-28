@@ -4,7 +4,7 @@ import json
 import faiss
 from sentence_transformers import SentenceTransformer
 
-model = SentenceTransformer('paraphrase-multilingual-MiniLM-L12-v2')
+model = SentenceTransformer('cointegrated/rubert-tiny2')
 
 resumes = pd.read_csv('data/resumes.csv')
 index = faiss.read_index('data/postings.index')
